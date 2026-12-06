@@ -4,6 +4,8 @@ A trip-price watcher: you set a total budget, destinations (or "surprise me") an
 
 **Solo project, MVP in progress (2026)**
 
+<img src="docs/home.png" alt="Nawylot start screen: describe a trip in one sentence" width="100%">
+
 ## Problem
 
 People want cheap trips but have no time to check prices every day. Existing alerts (Google Flights, Fly4free) track a single flight, not a whole trip within a budget.
@@ -21,6 +23,12 @@ People want cheap trips but have no time to check prices every day. Existing ale
 - **The user buys.** Booking goes through a partner link in one click. We never hold customers' money.
 - **Clean architecture.** Domain logic, price sources, billing and notifications are separate packages, so a new price source or alert channel is a small change.
 - **Built with AI agents.** Developed in autonomous Claude Code sessions working from a task list, with a log of every step.
+
+## Screens
+
+| A trip that fits the budget | The alert, by e-mail and WhatsApp |
+|---|---|
+| <img src="docs/deal.png" alt="Deal page with the full price breakdown"> | <img src="docs/alert-preview.png" alt="Alert preview for e-mail and WhatsApp"> |
 
 ## Stack
 
