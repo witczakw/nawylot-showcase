@@ -4,7 +4,7 @@ A trip-price watcher: you set a total budget, destinations (or "surprise me") an
 
 **Solo project, MVP in progress (2026)**
 
-<img src="docs/home.png" alt="Nawylot start screen: describe a trip in one sentence" width="100%">
+<img src="docs/landing.png" alt="Nawylot start screen: describe a trip in one sentence" width="100%">
 
 ## Problem
 
@@ -28,7 +28,7 @@ People want cheap trips but have no time to check prices every day. Existing ale
 
 | A trip that fits the budget | The alert, by e-mail and WhatsApp |
 |---|---|
-| <img src="docs/deal.png" alt="Deal page with the full price breakdown"> | <img src="docs/alert-preview.png" alt="Alert preview for e-mail and WhatsApp"> |
+| <img src="docs/deal-page.png" alt="Deal page with the full price breakdown"> | <img src="docs/alert.png" alt="Alert preview for e-mail and WhatsApp"> |
 
 ## Stack
 
